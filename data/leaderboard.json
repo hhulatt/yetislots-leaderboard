@@ -15,114 +15,156 @@
     80
   ],
   "boardSize": 25,
-  "totalWagered": 5121.78,
-  "playerCount": 15,
-  "cacheUpdatedAt": "2026-12-01 15:26:50",
-  "updatedAt": "2026-12-01T15:26:50.086Z",
+  "totalWagered": 20926.75,
+  "playerCount": 21,
+  "cacheUpdatedAt": "2026-12-02 18:06:42",
+  "updatedAt": "2026-12-02T18:06:42.095Z",
   "entries": [
     {
       "rank": 1,
-      "masked": "Nu**3r",
-      "hash": "e7dec22b89aadf56",
-      "wagered": 3777.93,
+      "masked": "Fr******44",
+      "hash": "82970d8e8fa03724",
+      "wagered": 9993.49,
       "prize": 400
     },
     {
       "rank": 2,
-      "masked": "It*******TV",
-      "hash": "0ce57335127e648d",
-      "wagered": 909.97,
+      "masked": "Cr*****ad",
+      "hash": "d994489420cc9352",
+      "wagered": 4106.33,
       "prize": 240
     },
     {
       "rank": 3,
-      "masked": "RA*****XX",
-      "hash": "56e04fd479ab58d2",
-      "wagered": 207.44,
+      "masked": "Nu**3r",
+      "hash": "e7dec22b89aadf56",
+      "wagered": 3777.93,
       "prize": 160
     },
     {
       "rank": 4,
-      "masked": "st****ie",
-      "hash": "44b6ba77bbc5f49d",
-      "wagered": 86.02,
+      "masked": "It*******TV",
+      "hash": "0ce57335127e648d",
+      "wagered": 1007.63,
       "prize": 120
     },
     {
       "rank": 5,
-      "masked": "Cr*****ad",
-      "hash": "d994489420cc9352",
-      "wagered": 64.48,
+      "masked": "sa*****xx",
+      "hash": "a23ed6f207fa7792",
+      "wagered": 457.74,
       "prize": 80
     },
     {
       "rank": 6,
       "masked": "Sn********er",
       "hash": "1e30f37b688d56a9",
-      "wagered": 37.73,
+      "wagered": 347.68,
       "prize": 0
     },
     {
       "rank": 7,
-      "masked": "jo***23",
-      "hash": "4cde054e53fe1a52",
-      "wagered": 12.83,
+      "masked": "De*********ft",
+      "hash": "4e22cd782f617df5",
+      "wagered": 287.83,
       "prize": 0
     },
     {
       "rank": 8,
-      "masked": "Sw******na",
-      "hash": "5c680b64511de6f3",
-      "wagered": 8.03,
+      "masked": "st****ie",
+      "hash": "44b6ba77bbc5f49d",
+      "wagered": 217.24,
       "prize": 0
     },
     {
       "rank": 9,
-      "masked": "sa*****xx",
-      "hash": "a23ed6f207fa7792",
-      "wagered": 4.99,
+      "masked": "RA*****XX",
+      "hash": "56e04fd479ab58d2",
+      "wagered": 207.44,
       "prize": 0
     },
     {
       "rank": 10,
-      "masked": "De*********ft",
-      "hash": "4e22cd782f617df5",
-      "wagered": 3.67,
+      "masked": "da*****sy",
+      "hash": "936f6a15ca6fbb61",
+      "wagered": 137.38,
       "prize": 0
     },
     {
       "rank": 11,
-      "masked": "Gi*********92",
-      "hash": "6c3952e7471f2adf",
-      "wagered": 3.12,
+      "masked": "JC******84",
+      "hash": "c50a7b7852b4b1d3",
+      "wagered": 110.58,
       "prize": 0
     },
     {
       "rank": 12,
-      "masked": "wi******tt",
-      "hash": "5e367f74a1f222de",
-      "wagered": 2.32,
+      "masked": "Gi*********92",
+      "hash": "6c3952e7471f2adf",
+      "wagered": 98.37,
       "prize": 0
     },
     {
       "rank": 13,
       "masked": "Cr*******00",
       "hash": "e7f057c2554a30e0",
-      "wagered": 1.59,
+      "wagered": 77.79,
       "prize": 0
     },
     {
       "rank": 14,
+      "masked": "Ka******ll",
+      "hash": "4d6b4d8e794656d7",
+      "wagered": 59.57,
+      "prize": 0
+    },
+    {
+      "rank": 15,
+      "masked": "jo***23",
+      "hash": "4cde054e53fe1a52",
+      "wagered": 21.61,
+      "prize": 0
+    },
+    {
+      "rank": 16,
+      "masked": "Sw******na",
+      "hash": "5c680b64511de6f3",
+      "wagered": 8.03,
+      "prize": 0
+    },
+    {
+      "rank": 17,
+      "masked": "wi******tt",
+      "hash": "5e367f74a1f222de",
+      "wagered": 4.19,
+      "prize": 0
+    },
+    {
+      "rank": 18,
+      "masked": "Sk****or",
+      "hash": "6199ab7d59ef3ea4",
+      "wagered": 2.95,
+      "prize": 0
+    },
+    {
+      "rank": 19,
       "masked": "Je********gg",
       "hash": "21274cd16675d4d4",
       "wagered": 1.35,
       "prize": 0
     },
     {
-      "rank": 15,
-      "masked": "Ka******ll",
-      "hash": "4d6b4d8e794656d7",
-      "wagered": 0.32,
+      "rank": 20,
+      "masked": "dy**********12",
+      "hash": "270da0d4b6ac5d2d",
+      "wagered": 1.02,
+      "prize": 0
+    },
+    {
+      "rank": 21,
+      "masked": "DA********69",
+      "hash": "f10fe1d14d679fd2",
+      "wagered": 0.61,
       "prize": 0
     }
   ]
