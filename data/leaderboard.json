@@ -15,10 +15,10 @@
     80
   ],
   "boardSize": 25,
-  "totalWagered": 33670.88,
+  "totalWagered": 34613.04,
   "playerCount": 23,
-  "cacheUpdatedAt": "2026-12-04 00:42:40",
-  "updatedAt": "2026-12-04T00:42:40.797Z",
+  "cacheUpdatedAt": "2026-12-04 11:29:24",
+  "updatedAt": "2026-12-04T11:29:24.708Z",
   "entries": [
     {
       "rank": 1,
@@ -29,16 +29,16 @@
     },
     {
       "rank": 2,
-      "masked": "Cr*****ad",
-      "hash": "d994489420cc9352",
-      "wagered": 4901.56,
+      "masked": "jo***23",
+      "hash": "4cde054e53fe1a52",
+      "wagered": 5194.44,
       "prize": 240
     },
     {
       "rank": 3,
-      "masked": "jo***23",
-      "hash": "4cde054e53fe1a52",
-      "wagered": 4813.41,
+      "masked": "Cr*****ad",
+      "hash": "d994489420cc9352",
+      "wagered": 4901.56,
       "prize": 160
     },
     {
@@ -52,14 +52,14 @@
       "rank": 5,
       "masked": "Sn********er",
       "hash": "1e30f37b688d56a9",
-      "wagered": 3921.05,
+      "wagered": 3930.38,
       "prize": 80
     },
     {
       "rank": 6,
       "masked": "st****ie",
       "hash": "44b6ba77bbc5f49d",
-      "wagered": 1554.75,
+      "wagered": 2073.28,
       "prize": 0
     },
     {
@@ -87,28 +87,28 @@
       "rank": 10,
       "masked": "Je********gg",
       "hash": "21274cd16675d4d4",
-      "wagered": 364.72,
+      "wagered": 366.09,
       "prize": 0
     },
     {
       "rank": 11,
       "masked": "Cr*******00",
       "hash": "e7f057c2554a30e0",
-      "wagered": 353.23,
+      "wagered": 354.1,
       "prize": 0
     },
     {
       "rank": 12,
       "masked": "JC******84",
       "hash": "c50a7b7852b4b1d3",
-      "wagered": 343.46,
+      "wagered": 352.37,
       "prize": 0
     },
     {
       "rank": 13,
       "masked": "Gi*********92",
       "hash": "6c3952e7471f2adf",
-      "wagered": 290.63,
+      "wagered": 291.1,
       "prize": 0
     },
     {
@@ -122,14 +122,14 @@
       "rank": 15,
       "masked": "Ka******ll",
       "hash": "4d6b4d8e794656d7",
-      "wagered": 282.18,
+      "wagered": 282.56,
       "prize": 0
     },
     {
       "rank": 16,
       "masked": "RA*****XX",
       "hash": "56e04fd479ab58d2",
-      "wagered": 234.07,
+      "wagered": 255.28,
       "prize": 0
     },
     {
@@ -157,7 +157,7 @@
       "rank": 20,
       "masked": "wi******tt",
       "hash": "5e367f74a1f222de",
-      "wagered": 4.3,
+      "wagered": 4.37,
       "prize": 0
     },
     {
